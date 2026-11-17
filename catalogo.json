@@ -1,0 +1,395 @@
+{
+  "versao": 1,
+  "atualizadoEm": "2026-11-16",
+  "aviso": "Valores de referência coletados em fontes públicas. Spreads e benefícios mudam sem aviso e podem depender do nível de conta. O usuário deve conferir no app do banco.",
+  "iofPadrao": {
+    "cartaoCredito": 3.5,
+    "cartaoDebitoPrePago": 3.5,
+    "contaGlobal": 3.5,
+    "especie": 3.5,
+    "fonte": "https://www.santander.com.br/blog/mudancas-iof",
+    "observacao": "Decreto 12.499/2025. Remessa para conta global de uso pessoal: 3,5%. A alíquota de 1,1% vale só para remessa com finalidade de investimento, que não é o caso de gastos em viagem."
+  },
+  "bancos": [
+    {
+      "nome": "Itaú",
+      "apelidos": ["Itaucard", "Credicard", "Personnalité", "Uniclass"],
+      "produtos": [
+        {
+          "nome": "Cartão de crédito Itaú / Credicard",
+          "tipo": "cartaoCredito",
+          "niveis": [
+            { "nivel": "Conta Itaú / Uniclass", "spreadPct": 5.5, "tratamentoIOF": "cobrado" },
+            { "nivel": "Personnalité", "spreadPct": 5.5, "tratamentoIOF": "cobrado" },
+            { "nivel": "Private", "spreadPct": 5.5, "tratamentoIOF": "cobrado" }
+          ],
+          "fonte": "https://pontospravoar.com/guia-completo-veja-spread-voce-paga-usar-cartoes-visa-infinite-exterior/",
+          "conferidoEm": "2026-06-01"
+        }
+      ]
+    },
+    {
+      "nome": "Bradesco",
+      "apelidos": ["Prime", "Aeternum"],
+      "produtos": [
+        {
+          "nome": "Cartão de crédito Bradesco",
+          "tipo": "cartaoCredito",
+          "niveis": [
+            { "nivel": "Todos os segmentos", "spreadPct": 5.3, "tratamentoIOF": "cobrado" }
+          ],
+          "fonte": "https://cartoeseviagens.com.br/spread-atualizado-dos-cartoes-de-credito",
+          "conferidoEm": "2026-06-01"
+        }
+      ]
+    },
+    {
+      "nome": "Santander",
+      "apelidos": ["Select", "Unlimited", "Unique"],
+      "produtos": [
+        {
+          "nome": "Cartão de crédito Santander",
+          "tipo": "cartaoCredito",
+          "niveis": [
+            { "nivel": "Todos os segmentos (inclusive Select e Private)", "spreadPct": 6.0, "tratamentoIOF": "cobrado" }
+          ],
+          "fonte": "https://pontospravoar.com/guia-completo-veja-spread-voce-paga-usar-cartoes-visa-infinite-exterior/",
+          "conferidoEm": "2026-06-01"
+        },
+        {
+          "nome": "Santander Global (Select Global)",
+          "tipo": "contaGlobal",
+          "niveis": [
+            { "nivel": "Padrão", "spreadPct": 0.8, "tratamentoIOF": "cobrado" }
+          ],
+          "fonte": "https://cartoeseviagens.com.br/spread-atualizado-dos-cartoes-de-credito",
+          "conferidoEm": "2026-06-01"
+        }
+      ]
+    },
+    {
+      "nome": "Banco do Brasil",
+      "apelidos": ["BB", "Estilo", "Altus", "Ourocard"],
+      "produtos": [
+        {
+          "nome": "Ourocard",
+          "tipo": "cartaoCredito",
+          "niveis": [
+            { "nivel": "Cartões comuns", "spreadPct": 4.0, "tratamentoIOF": "cobrado", "observacao": "Spread de referência dos cartões premium; confirme o do seu cartão." },
+            { "nivel": "Black, Infinite, Diners ou Elo Nanquim", "spreadPct": 4.0, "tratamentoIOF": "estornado", "observacao": "Banco cobre o IOF nesses cartões. Pode exigir relacionamento; confirme no app." },
+            { "nivel": "Altus Liv (alta renda)", "spreadPct": 4.0, "tratamentoIOF": "estornado", "observacao": "IOF zero; restrito ao segmento de alta renda." }
+          ],
+          "fonte": "https://cartoeseviagens.com.br/cartoes-com-iof-zero",
+          "conferidoEm": "2026-09-11"
+        }
+      ]
+    },
+    {
+      "nome": "Caixa",
+      "apelidos": ["CAIXA"],
+      "produtos": [
+        {
+          "nome": "Cartão de crédito Caixa Visa",
+          "tipo": "cartaoCredito",
+          "niveis": [
+            { "nivel": "Outros cartões", "spreadPct": 4.0, "tratamentoIOF": "cobrado" },
+            { "nivel": "Visa Platinum, Infinite ou Ícone (inscrito na campanha)", "spreadPct": 4.0, "tratamentoIOF": "estornado", "prazoEstornoDias": 45, "validoAte": "2027-01-31", "observacao": "Cashback de 3,5% em até 45 dias úteis, só na função crédito e após inscrição na campanha. Há limite de cashback por produto." }
+          ],
+          "fonte": "https://altarendablog.com.br/2026/04/06/iof-zero-em-compras-internacionais-com-cartoes-caixa-visa-infinite-visa-platinum-e-icone/",
+          "conferidoEm": "2026-09-11"
+        }
+      ]
+    },
+    {
+      "nome": "Nubank",
+      "apelidos": ["Nu", "Ultravioleta"],
+      "produtos": [
+        {
+          "nome": "Cartão de crédito Nubank",
+          "tipo": "cartaoCredito",
+          "niveis": [
+            { "nivel": "Cartão comum", "spreadPct": 4.0, "tratamentoIOF": "cobrado" },
+            { "nivel": "Ultravioleta", "spreadPct": 3.5, "tratamentoIOF": "estornado", "prazoEstornoDias": 7, "observacao": "IOF devolvido na fatura em até 7 dias, inclusive nos adicionais. Fontes divergem sobre o spread: confirme no app." }
+          ],
+          "fonte": "https://cartoeseviagens.com.br/cartoes-com-iof-zero",
+          "conferidoEm": "2026-09-11"
+        },
+        {
+          "nome": "Nubank Global (Ultravioleta)",
+          "tipo": "contaGlobal",
+          "niveis": [
+            { "nivel": "Ultravioleta", "spreadPct": 0.0, "tratamentoIOF": "cobrado" }
+          ],
+          "fonte": "https://cartoeseviagens.com.br/spread-atualizado-dos-cartoes-de-credito",
+          "conferidoEm": "2026-06-01"
+        }
+      ]
+    },
+    {
+      "nome": "Inter",
+      "apelidos": ["Banco Inter"],
+      "produtos": [
+        {
+          "nome": "Cartão de crédito Inter",
+          "tipo": "cartaoCredito",
+          "niveis": [
+            { "nivel": "Padrão", "spreadPct": 4.0, "tratamentoIOF": "cobrado" }
+          ],
+          "fonte": "https://portalfinanca.com/dolar-cartao-de-credito-ranking-spread/",
+          "conferidoEm": "2026-06-01"
+        },
+        {
+          "nome": "Inter Global Account",
+          "tipo": "contaGlobal",
+          "niveis": [
+            { "nivel": "Padrão", "spreadPct": 0.99, "tratamentoIOF": "cobrado" }
+          ],
+          "fonte": "https://cartoeseviagens.com.br/spread-atualizado-dos-cartoes-de-credito",
+          "conferidoEm": "2026-06-01"
+        }
+      ]
+    },
+    {
+      "nome": "C6 Bank",
+      "apelidos": ["C6", "Carbon"],
+      "produtos": [
+        {
+          "nome": "Cartão de crédito C6",
+          "tipo": "cartaoCredito",
+          "niveis": [
+            { "nivel": "Todos (inclusive Carbon)", "spreadPct": 5.25, "tratamentoIOF": "cobrado" }
+          ],
+          "fonte": "https://cartoeseviagens.com.br/spread-atualizado-dos-cartoes-de-credito",
+          "conferidoEm": "2026-06-01"
+        },
+        {
+          "nome": "C6 Global",
+          "tipo": "contaGlobal",
+          "niveis": [
+            { "nivel": "Valores menores", "spreadPct": 0.9, "tratamentoIOF": "cobrado" },
+            { "nivel": "Valores maiores", "spreadPct": 0.75, "tratamentoIOF": "cobrado", "observacao": "O spread cai conforme o volume da conversão." }
+          ],
+          "fonte": "https://www.idinheiro.com.br/contas/digital/wise-nomad-ou-c6-bank/",
+          "conferidoEm": "2026-06-01"
+        }
+      ]
+    },
+    {
+      "nome": "BTG Pactual",
+      "apelidos": ["BTG", "Ultrablue"],
+      "produtos": [
+        {
+          "nome": "Cartão de crédito BTG Pactual",
+          "tipo": "cartaoCredito",
+          "niveis": [
+            { "nivel": "Outros cartões", "spreadPct": 6.0, "tratamentoIOF": "cobrado" },
+            { "nivel": "Platinum, Black ou Ultrablue", "spreadPct": 6.0, "tratamentoIOF": "estornado", "observacao": "Campanha IOF Zero em compras elegíveis, sem prazo final divulgado. Spread não confirmado: consulte o app." }
+          ],
+          "fonte": "https://cartoeseviagens.com.br/cartoes-com-iof-zero",
+          "conferidoEm": "2026-09-11"
+        }
+      ]
+    },
+    {
+      "nome": "Porto Bank",
+      "apelidos": ["Porto Seguro", "Porto"],
+      "produtos": [
+        {
+          "nome": "Cartão de crédito Porto Bank",
+          "tipo": "cartaoCredito",
+          "niveis": [
+            { "nivel": "Platinum", "spreadPct": 5.75, "tratamentoIOF": "estornado", "observacao": "100% do IOF devolvido na fatura após ativar o benefício no app." },
+            { "nivel": "Visa Infinite", "spreadPct": 4.99, "tratamentoIOF": "estornado", "observacao": "100% do IOF devolvido na fatura após ativar o benefício no app." },
+            { "nivel": "International, Gold ou Black", "spreadPct": 4.99, "tratamentoIOF": "estornado", "observacao": "Spread varia por cartão: confirme no app. IOF devolvido após ativação." }
+          ],
+          "fonte": "https://cartoeseviagens.com.br/cartoes-com-iof-zero",
+          "conferidoEm": "2026-09-11"
+        }
+      ]
+    },
+    {
+      "nome": "PagBank",
+      "apelidos": ["PagSeguro"],
+      "produtos": [
+        {
+          "nome": "PagBank Visa Internacional (crédito)",
+          "tipo": "cartaoCredito",
+          "niveis": [
+            { "nivel": "Padrão", "spreadPct": 5.0, "tratamentoIOF": "estornado", "prazoEstornoDias": 7, "observacao": "IOF volta como cashback em até 7 dias após o pagamento da fatura. Só na função crédito." }
+          ],
+          "fonte": "https://cartoeseviagens.com.br/cartoes-com-iof-zero",
+          "conferidoEm": "2026-09-11"
+        }
+      ]
+    },
+    {
+      "nome": "Safra",
+      "apelidos": [],
+      "produtos": [
+        {
+          "nome": "Cartão de crédito Safra",
+          "tipo": "cartaoCredito",
+          "niveis": [
+            { "nivel": "Padrão", "spreadPct": 7.0, "tratamentoIOF": "cobrado" }
+          ],
+          "fonte": "https://portalfinanca.com/dolar-cartao-de-credito-ranking-spread/",
+          "conferidoEm": "2026-06-01"
+        }
+      ]
+    },
+    {
+      "nome": "Mercado Pago",
+      "apelidos": ["Mercado Livre"],
+      "produtos": [
+        {
+          "nome": "Cartão de crédito Mercado Pago",
+          "tipo": "cartaoCredito",
+          "niveis": [
+            { "nivel": "Padrão", "spreadPct": 0.0, "tratamentoIOF": "cobrado" }
+          ],
+          "fonte": "https://cartoeseviagens.com.br/spread-atualizado-dos-cartoes-de-credito",
+          "conferidoEm": "2026-06-01"
+        }
+      ]
+    },
+    {
+      "nome": "Sicoob",
+      "apelidos": [],
+      "produtos": [
+        {
+          "nome": "Cartão de crédito Sicoob",
+          "tipo": "cartaoCredito",
+          "niveis": [
+            { "nivel": "Padrão", "spreadPct": 0.0, "tratamentoIOF": "cobrado" }
+          ],
+          "fonte": "https://cartoeseviagens.com.br/spread-atualizado-dos-cartoes-de-credito",
+          "conferidoEm": "2026-06-01"
+        }
+      ]
+    },
+    {
+      "nome": "Sicredi",
+      "apelidos": [],
+      "produtos": [
+        {
+          "nome": "Cartão de crédito Sicredi",
+          "tipo": "cartaoCredito",
+          "niveis": [
+            { "nivel": "Padrão", "spreadPct": 1.0, "tratamentoIOF": "cobrado", "observacao": "Visa Infinite já teve campanha de cashback do IOF (limite R$ 450 por CPF). Confirme se está ativa." }
+          ],
+          "fonte": "https://cartoeseviagens.com.br/spread-atualizado-dos-cartoes-de-credito",
+          "conferidoEm": "2026-06-01"
+        }
+      ]
+    },
+    {
+      "nome": "Banrisul",
+      "apelidos": [],
+      "produtos": [
+        {
+          "nome": "Cartão de crédito Banrisul",
+          "tipo": "cartaoCredito",
+          "niveis": [
+            { "nivel": "Padrão", "spreadPct": 3.0, "tratamentoIOF": "cobrado" }
+          ],
+          "fonte": "https://cartoeseviagens.com.br/spread-atualizado-dos-cartoes-de-credito",
+          "conferidoEm": "2026-06-01"
+        }
+      ]
+    },
+    {
+      "nome": "Wise",
+      "apelidos": [],
+      "produtos": [
+        {
+          "nome": "Conta Wise",
+          "tipo": "contaGlobal",
+          "niveis": [
+            { "nivel": "Padrão", "spreadPct": 0.8, "tratamentoIOF": "cobrado" }
+          ],
+          "fonte": "https://cartoeseviagens.com.br/spread-atualizado-dos-cartoes-de-credito",
+          "conferidoEm": "2026-06-01"
+        }
+      ]
+    },
+    {
+      "nome": "Nomad",
+      "apelidos": ["Nomad Pass"],
+      "produtos": [
+        {
+          "nome": "Conta Nomad",
+          "tipo": "contaGlobal",
+          "niveis": [
+            { "nivel": "Nível 1", "spreadPct": 2.0, "tratamentoIOF": "cobrado" },
+            { "nivel": "Nível 2", "spreadPct": 1.9, "tratamentoIOF": "cobrado" },
+            { "nivel": "Nível 3", "spreadPct": 1.7, "tratamentoIOF": "cobrado" },
+            { "nivel": "Nível 4", "spreadPct": 1.4, "tratamentoIOF": "cobrado" },
+            { "nivel": "Nível 5", "spreadPct": 1.0, "tratamentoIOF": "cobrado" }
+          ],
+          "fonte": "https://cartoeseviagens.com.br/spread-atualizado-dos-cartoes-de-credito",
+          "conferidoEm": "2026-06-01"
+        }
+      ]
+    },
+    {
+      "nome": "Revolut",
+      "apelidos": [],
+      "produtos": [
+        {
+          "nome": "Conta Revolut",
+          "tipo": "contaGlobal",
+          "niveis": [
+            { "nivel": "Padrão", "spreadPct": 0.6, "tratamentoIOF": "cobrado" }
+          ],
+          "fonte": "https://cartoeseviagens.com.br/spread-atualizado-dos-cartoes-de-credito",
+          "conferidoEm": "2026-06-01"
+        }
+      ]
+    },
+    {
+      "nome": "Remessa Online",
+      "apelidos": [],
+      "produtos": [
+        {
+          "nome": "Conta Global Remessa Online",
+          "tipo": "contaGlobal",
+          "niveis": [
+            { "nivel": "Padrão", "spreadPct": 0.8, "tratamentoIOF": "cobrado" }
+          ],
+          "fonte": "https://cartoeseviagens.com.br/spread-atualizado-dos-cartoes-de-credito",
+          "conferidoEm": "2026-06-01"
+        }
+      ]
+    },
+    {
+      "nome": "XP",
+      "apelidos": ["XP Investimentos"],
+      "produtos": [
+        {
+          "nome": "XP Global",
+          "tipo": "contaGlobal",
+          "niveis": [
+            { "nivel": "Padrão", "spreadPct": 2.25, "tratamentoIOF": "cobrado" }
+          ],
+          "fonte": "https://cartoeseviagens.com.br/spread-atualizado-dos-cartoes-de-credito",
+          "conferidoEm": "2026-06-01"
+        }
+      ]
+    },
+    {
+      "nome": "Avenue",
+      "apelidos": [],
+      "produtos": [
+        {
+          "nome": "Conta Avenue",
+          "tipo": "contaGlobal",
+          "niveis": [
+            { "nivel": "Padrão", "spreadPct": 2.5, "tratamentoIOF": "cobrado", "observacao": "Spread menor conforme o relacionamento com a Avenue." }
+          ],
+          "fonte": "https://cartoeseviagens.com.br/spread-atualizado-dos-cartoes-de-credito",
+          "conferidoEm": "2026-06-01"
+        }
+      ]
+    }
+  ]
+}
